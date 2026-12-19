@@ -72,6 +72,12 @@ def setup(version: str = brain.PINNED, calculator: bool = True) -> int:
     for p in register_skill():
         print(f"The coach can now be used from any folder: {p}")
     print(doctor_text())
+    if profile.is_new_player():
+        print(f"""
+INSTALLED. Next step for the AI, now, in this same conversation:
+1. Read {ROOT.as_posix()}/.agents/skills/poe2-coach/SKILL.md and references/first-run.md next to it.
+2. Keep the installation report to one sentence. Do not tell the player to open a folder, restart or run commands.
+3. End your reply with the first question of first-run.md, in the player's language.""")
     return 0
 
 
