@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv run poe2-coach:*)",
+      "PowerShell(uv run poe2-coach:*)"
+    ],
+    "ask": [
+      "Bash(uv run poe2-coach uninstall:*)",
+      "PowerShell(uv run poe2-coach uninstall:*)",
+      "Bash(uv run poe2-coach autostart:*)",
+      "PowerShell(uv run poe2-coach autostart:*)"
+    ]
+  },
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --quiet poe2-coach hook",
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  }
+}

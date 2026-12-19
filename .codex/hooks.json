@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --quiet poe2-coach hook",
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  }
+}

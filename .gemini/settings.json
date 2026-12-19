@@ -1,0 +1,20 @@
+{
+  "context": {
+    "fileName": [
+      "AGENTS.md"
+    ]
+  },
+  "hooks": {
+    "BeforeAgent": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --quiet poe2-coach hook --event BeforeAgent",
+            "name": "poe2-coach-context"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "checked": "2026-12-19",
+  "sources": [
+    {"name": "GGG patch notes", "url": "https://www.pathofexile.com/forum/view-forum/2212", "match": ["pathofexile.com/forum", "pathofexile2.com"],
+     "use_for": "what changed in a patch (official)", "ai_can_read": false,
+     "note": "Official. The site's terms forbid automated extraction, so use `game wiki patches` instead. Never touch /trade or /api."},
+    {"name": "PoE2DB", "url": "https://poe2db.tw/us/", "match": ["poe2db.tw"],
+     "use_for": "gems, items, passives, numbers, and official names in 13 languages (/tr/, /de/, ...)", "ai_can_read": true},
+    {"name": "PoE2 Wiki", "url": "https://www.poe2wiki.net", "match": ["poe2wiki.net"],
+     "use_for": "mechanics explained in words, quests, bosses", "ai_can_read": false},
+    {"name": "Path of Building 2", "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2", "match": ["github.com/pathofbuildingcommunity"],
+     "use_for": "the player's real character, passive tree data, damage maths", "ai_can_read": true,
+     "note": "Already on this computer: use `character`, `tree` and `game pob` instead of the website."},
+    {"name": "Maxroll", "url": "https://maxroll.gg/poe2/build-guides", "match": ["maxroll.gg/poe2"],
+     "use_for": "build guides with named authors, levelling, tier lists", "ai_can_read": true},
+    {"name": "PoE Vault", "url": "https://www.poe-vault.com/poe2", "match": ["poe-vault.com"],
+     "use_for": "build guides and beginner guides", "ai_can_read": true,
+     "note": "Check the date on each article; the hub page shows none."},
+    {"name": "RaidDex", "url": "https://raiddex.com/en/path-of-exile-2/builds", "match": ["raiddex.com/en/path-of-exile-2", "raiddex.com/de/path-of-exile-2"],
+     "use_for": "editorial builds with level-by-level gem and passive order", "ai_can_read": true,
+     "note": "Only editorial builds with a named editor. Community builds there are not reviewed: treat those as outside the list."},
+    {"name": "Mobalytics", "url": "https://mobalytics.gg/poe-2/builds", "match": ["mobalytics.gg/poe-2"],
+     "use_for": "build guides by known creators", "ai_can_read": false},
+    {"name": "poe.ninja", "url": "https://poe.ninja/poe2/builds", "match": ["poe.ninja/poe2"],
+     "use_for": "how many people really play a build at the top of the ladder", "ai_can_read": false,
+     "note": "Popularity, not a guide. A build that nobody plays is a warning sign."},
+    {"name": "FilterBlade / NeverSink", "url": "https://www.filterblade.xyz/?game=Poe2", "match": ["filterblade.xyz", "github.com/neversinkdev"],
+     "use_for": "loot filters only", "ai_can_read": true}
+  ]
+}

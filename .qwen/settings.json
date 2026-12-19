@@ -1,0 +1,22 @@
+{
+  "context": {
+    "fileName": [
+      "AGENTS.md"
+    ]
+  },
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --quiet poe2-coach hook",
+            "timeout": 20,
+            "name": "poe2-coach-context"
+          }
+        ]
+      }
+    ]
+  },
+  "$version": 4
+}

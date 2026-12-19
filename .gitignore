@@ -1,0 +1,12 @@
+# Everything personal stays on the player's computer
+/data/
+/profile/
+/.tools/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# local agent state
+.claude/settings.local.json
+.claude/handoff.md
+STATE.md
