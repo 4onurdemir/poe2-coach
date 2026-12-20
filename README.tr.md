@@ -79,7 +79,7 @@ Verilerin bilgisayarında kalır; yapay zekâ programının kendi servisine gön
 
 [Path of Building 2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) ve lifan-builds'in
 [poe2brain](https://github.com/lifan-builds/poe2brain) (GPL-3.0) projeleri sayesinde var. İkisi de senin kurduğun ayrı programlar; kodları bu
-projede yer almıyor. Kendi kodumuz: [MIT](LICENSE).
+projede yer almıyor. Kendi kodumuz: [MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
 
 This product isn't affiliated with or endorsed by Grinding Gear Games in any way.
 (Bu ürün Grinding Gear Games ile bağlantılı değildir ve onun tarafından onaylanmamıştır.)

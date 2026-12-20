@@ -91,6 +91,6 @@ Your data stays on your computer, except for what your AI client sends to its AI
 
 Built on the work of [Path of Building 2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) and
 [poe2brain](https://github.com/lifan-builds/poe2brain) by lifan-builds (GPL-3.0). Both are separate programs that you install; none of their code
-is included here. Own code: [MIT](LICENSE).
+is included here. Own code: [MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
 
 This product isn't affiliated with or endorsed by Grinding Gear Games in any way.
